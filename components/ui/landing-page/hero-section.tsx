@@ -3,6 +3,7 @@ import { Badge } from "@/components/ui/badge"
 import  Link from "next/link"
 import HeroInfo from "./hero-info";
 import Featured from "../featured-section/featured";
+import FeaturedHead from "../featured-section/featured-head";
 import { LiveBadge } from "../live-badge";
 export default function HeroSection() {
     return (
@@ -36,6 +37,7 @@ export default function HeroSection() {
                 <HeroInfo num="50K+" desc="Monthly Visitors" logo="/views.svg"/>
                 </div>
             </div>
+            <FeaturedHead/>
             <Featured/>
         </section>
     );
